@@ -6,7 +6,7 @@ when I want to have a little fun.
 
 This is a fresh profile where I will building, exploring and uploading small projects or new skills.
 
-═════════════════════════════════════════════════════════════════════════════════════════
+═════════════════════════════════════════════════════════════════════════════════════
 
 ### Stuff about me 
 
