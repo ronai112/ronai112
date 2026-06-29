@@ -1,16 +1,15 @@
-## Hi there 👋
+# Welcome to my profile!
 
-<!--
-**ronai112/ronai112** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am Ronai (alias), I am from Spain (Barcelona) and I am currently learning computer 
+architecture (Nand2Tetris) and coding. I code in various languages such as Python, C and Processing 
+when I want to have a little fun.
 
-Here are some ideas to get you started:
+This is a fresh profile where I will building, exploring and uploading small projects or new skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+═════════════════════════════════════════════════════════════════════════════════════════
+
+### Stuff about me 
+
+~ I enjoy building simple and useful stuff that I can use every day 🔥                                                                                                     
+~ I have 2 black cats 🐈‍⬛🐈‍⬛                                                                                                                                                  
+~ into politics, philosophy and anime 🫠
